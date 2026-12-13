@@ -142,6 +142,7 @@ export default function Home() {
         <nav aria-label="Footer">
           <a href="/about">About</a><a href="/process">Process</a>
           <a href="/playbook/agentic-operations">Playbook</a><a href="#faq">FAQ</a><a href="/contact">Contact</a>
+          <a href="https://app.alamost.com/sign-up">Create account</a>
         </nav>
         <p>© 2026 Alamo St Advisors · Austin, Texas<br />Advisory services cover AI strategy and technology only. We do not provide financial, investment, legal, or tax advice.</p>
       </footer>
