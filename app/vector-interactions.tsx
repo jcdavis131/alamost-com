@@ -38,7 +38,7 @@ export function Navigation({children}: {children: ReactNode}) {
         <div onClick={() => setOpen(false)}>{children}</div>
         <nav aria-label="Company and workspace">
           {links.slice(3)}
-          <a className="vr-signin" href="https://app.alamost.com/" aria-label="Sign in to Vector Research with Vercel" title="Team sign-in with Vercel" onClick={() => setOpen(false)}>
+          <a className="vr-signin" href="https://app.alamost.com/" aria-label="Sign in to Vector Research" title="Sign in with a passkey" onClick={() => setOpen(false)}>
             Sign in <span aria-hidden="true">↗</span>
           </a>
         </nav>
