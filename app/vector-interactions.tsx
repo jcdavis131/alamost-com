@@ -36,8 +36,12 @@ export function Navigation({children}: {children: ReactNode}) {
         <nav aria-label="Products">{links.slice(0, 3)}</nav>
         <button ref={toggle} type="button" aria-expanded={open} aria-controls="vr-mobile" onClick={() => setOpen(!open)}>{open ? "Close" : "Menu"}</button>
         <div onClick={() => setOpen(false)}>{children}</div>
-        <nav aria-label="Company">{links.slice(3)}</nav>
-        <a className="vr-contact" href="/contact">Contact</a>
+        <nav aria-label="Company and workspace">
+          {links.slice(3)}
+          <a className="vr-signin" href="https://app.alamost.com/" aria-label="Sign in to Vector Research with Vercel" title="Team sign-in with Vercel" onClick={() => setOpen(false)}>
+            Sign in <span aria-hidden="true">↗</span>
+          </a>
+        </nav>
       </div>
       <nav aria-label="Mobile" id="vr-mobile" hidden={!open}>{links}</nav>
     </header>
