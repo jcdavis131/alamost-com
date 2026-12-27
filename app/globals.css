@@ -2,72 +2,8 @@
 @tailwind components;
 @tailwind utilities;
 
-/* ------------------------------------------------------------------
-   Alamo St Advisors — design tokens
-   Limestone paper, iron-gall ink, one oxblood accent.
-   System stacks only: no webfonts, no tracking.
-   ------------------------------------------------------------------ */
-
-:root {
-  color-scheme: light dark;
-
-  /* palette — light (limestone by day) */
-  --paper: #f1ece2;
-  --paper-2: #e9e2d4;
-  --ink: #1e1a15;
-  --ink-2: #5a5144;
-  --line: #d5cab6;
-  --line-strong: #b3a68e;
-  --accent: #7b2d1e;
-  --accent-hover: #5e2014;
-  --on-accent: #f6f1e7;
-
-  /* the one inverted band */
-  --band: #1e1a15;
-  --band-ink: #ece5d7;
-  --band-ink-2: #a99f8d;
-  --band-line: #3a342b;
-  --band-accent: #d49178;
-
-  /* type */
-  --font-display: Charter, "Bitstream Charter", "Iowan Old Style", "Sitka Text",
-    Cambria, Georgia, serif;
-  --font-text: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue",
-    Helvetica, Arial, "Liberation Sans", sans-serif;
-
-  --step--2: 0.6875rem; /* 11 — labels */
-  --step--1: 0.8125rem; /* 13 — small */
-  --step-0: 1.0625rem; /* 17 — body */
-  --step-1: clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem); /* 18–20 — lead */
-  --step-2: clamp(1.375rem, 1.2rem + 0.6vw, 1.625rem); /* item titles */
-  --step-3: clamp(1.875rem, 1.45rem + 1.7vw, 2.75rem); /* section titles */
-  --step-4: clamp(2.5rem, 1.6rem + 3.9vw, 4.75rem); /* page titles */
-
-  --measure: 38rem;
-  --gutter: clamp(1rem, 4vw, 3rem);
-  --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    /* limestone by night */
-    --paper: #14120f;
-    --paper-2: #1c1915;
-    --ink: #ece5d7;
-    --ink-2: #a99f8d;
-    --line: #2d2821;
-    --line-strong: #4a4237;
-    --accent: #d49178;
-    --accent-hover: #e6ab94;
-    --on-accent: #14120f;
-
-    --band: #1c1915;
-    --band-ink: #ece5d7;
-    --band-ink-2: #a99f8d;
-    --band-line: #342e26;
-    --band-accent: #d49178;
-  }
-}
+/* Design tokens live in ./drafting-board-tokens.css (shared Drafting Board
+   source of truth, imported before this file in app/layout.tsx). */
 
 /* ------------------------------------------------------------------ base */
 
@@ -332,6 +268,9 @@ a:hover .arrow,
   color: var(--ink-2);
   text-decoration: none;
   position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap-min);
   padding-block: 0.5rem;
   transition: color 0.4s var(--ease);
 }
@@ -340,7 +279,7 @@ a:hover .arrow,
   position: absolute;
   left: 0;
   right: 0;
-  bottom: 0.2rem;
+  bottom: 0.45rem;
   height: 1px;
   background: var(--accent);
   transform: scaleX(0);

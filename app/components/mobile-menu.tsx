@@ -35,7 +35,7 @@ export default function MobileMenu({ links }: { links: Link[] }) {
   return (
     <details ref={ref} className="menu group">
       <summary
-        className="nav-link flex cursor-pointer list-none items-center gap-2.5 [&::-webkit-details-marker]:hidden"
+        className="nav-link !flex min-h-[44px] cursor-pointer list-none items-center gap-2.5 [&::-webkit-details-marker]:hidden"
         aria-label="Menu"
       >
         <span aria-hidden="true" className="relative block h-2 w-4">
@@ -54,7 +54,7 @@ export default function MobileMenu({ links }: { links: Link[] }) {
               <a
                 href={l.href}
                 onClick={() => ref.current?.removeAttribute("open")}
-                className="display block py-3 text-center text-2xl text-[var(--ink)] no-underline hover:text-[var(--accent)]"
+                className="display flex min-h-[44px] items-center justify-center py-3 text-center text-2xl text-[var(--ink)] no-underline hover:text-[var(--accent)]"
               >
                 {l.label}
               </a>
