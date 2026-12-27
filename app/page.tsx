@@ -4,7 +4,7 @@ import { Navigation, OfferStudy } from "./vector-interactions";
 import "./vector-home.css";
 
 const title = "Vector Research by Alamo St Advisors";
-const description = "Tools for professional decisions and research on how well AI performs the same work. Our first focus is Compensation & Total Rewards.";
+const description = "Tools for compensation and total rewards teams, and research on how well AI performs the same professional work. Vector Research by Alamo St Advisors, led by JC Davis.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -79,7 +79,7 @@ export default function Home() {
           <Observatory />
           <div className="vr-label vr-rule">Compensation &amp; Total Rewards</div>
           <h1 id="vr-title">Professional judgment,<br /><em>put to the test.</em></h1>
-          <p>An offer can fit the pay range and still need a second approval. We’re building tools that flag those exceptions and benchmarks that test whether AI catches them.</p>
+          <p>Built for compensation and total rewards teams. An offer can fit the pay range and still need a second approval — we’re building tools that flag those exceptions and benchmarks that test whether AI catches them.</p>
           <div className="vr-ctas">
             <a href="#platform" className="vr-btn vr-primary">Try a pay decision <span aria-hidden="true">→</span></a>
             <a href="#bench" className="vr-btn">How we evaluate AI</a>
@@ -116,22 +116,23 @@ export default function Home() {
             <div id="approach">
               <div className="vr-label">Independent advisory · Austin, Texas</div>
               <h2>Alamo St Advisors</h2>
-              <p>We’re building Vector Research, a professional intelligence platform starting with compensation and total rewards. Our advisory practice helps product and data teams decide where to use AI, test its performance, and build working software.</p>
-              <a className="vr-btn vr-primary" href="/contact">Start a conversation <span aria-hidden="true">→</span></a>
+              <p>Alamo St Advisors is led by JC Davis, its principal. We’re building Vector Research, a professional intelligence platform starting with compensation and total rewards. Our advisory practice helps product and data teams decide where to use AI, test its performance, and build working software — starting with one productized offer: a two-to-four-week AI needs assessment.</p>
+              <a className="vr-btn vr-primary" href="/advisory">See the advisory offer <span aria-hidden="true">→</span></a>
             </div>
             <div className="vr-links" id="services">
-              <a href="/services/needs-assessments">Needs assessments <span aria-hidden="true">→</span></a>
+              <a href="/advisory">Advisory: needs assessment, 2–4 weeks <span aria-hidden="true">→</span></a>
+              <a href="/services/needs-assessments">Needs assessments in detail <span aria-hidden="true">→</span></a>
               <a href="/services/benchmarking">Benchmarking <span aria-hidden="true">→</span></a>
               <a href="/services/custom-solutions">Custom solutions <span aria-hidden="true">→</span></a>
               <details id="work">
                 <summary>Selected work</summary>
-                <p>Explore the principal’s work in embedding maps and data visualization with <a href="https://hoops.dumbmodel.com">Vector Hoops</a> and <a href="https://eye.jcamd.com">Embedding Atlas</a>.</p>
+                <p>Explore JC Davis’s work in embedding maps and data visualization with <a href="https://hoops.dumbmodel.com">Vector Hoops</a> and <a href="https://eye.jcamd.com">Embedding Atlas</a>.</p>
               </details>
               <details id="faq">
                 <summary>Common questions</summary>
                 <p><strong>Can I use Vector Research with employee data?</strong> This example uses fictional figures only. Please keep employee and employer information private.</p>
                 <p><strong>Are benchmark scores available?</strong> The evaluation is in development. Independent practitioner review is still needed before we can report validated results.</p>
-                <p><strong>How do advisory projects start?</strong> We start with your decision, agree on a fixed scope, and hand over the work with documentation. <a href="/process">See the process</a>.</p>
+                <p><strong>How do advisory projects start?</strong> With the <a href="/advisory">two-to-four-week needs assessment</a>: we start with your decision, agree on a fixed scope, and hand over the work with documentation. <a href="/process">See the process</a>.</p>
               </details>
             </div>
           </div>
@@ -140,8 +141,9 @@ export default function Home() {
       <footer className="vr-frame vr-end">
         <Signature />
         <nav aria-label="Footer">
-          <a href="/about">About</a><a href="/process">Process</a>
-          <a href="/playbook/agentic-operations">Playbook</a><a href="#faq">FAQ</a><a href="/contact">Contact</a>
+          <a href="/#platform">Platform</a><a href="/#bench">Bench</a><a href="/#research">Research</a>
+          <a href="/advisory">Advisory</a><a href="/about">About</a><a href="/contact">Contact</a>
+          <a href="https://app.alamost.com/">Sign in</a>
           <a href="https://app.alamost.com/sign-up">Create account</a>
         </nav>
         <p>© 2026 Alamo St Advisors · Austin, Texas<br />Advisory services cover AI strategy and technology only. We do not provide financial, investment, legal, or tax advice.</p>

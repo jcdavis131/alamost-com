@@ -40,8 +40,8 @@ export default function ServicePage({
         <PageHero
           label={
             <>
-              <a href="/#services" className="no-underline hover:text-[var(--accent-hover)]">
-                Services
+              <a href="/advisory" className="inline-flex min-h-[44px] items-center no-underline hover:text-[var(--accent-hover)]">
+                Advisory
               </a>
               <span aria-hidden="true" className="mx-3 opacity-60">
                 ·

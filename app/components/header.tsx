@@ -1,18 +1,9 @@
 import { Mark } from "@/app/components/marks";
 import MobileMenu from "@/app/components/mobile-menu";
+import { SITE_NAV } from "@/app/components/site-nav";
 
-export const NAV_LEFT = [
-  { href: "/#services", label: "Services" },
-  { href: "/#work", label: "Work" },
-  { href: "/process", label: "Process" },
-];
-
-export const NAV_RIGHT = [
-  { href: "/playbook/agentic-operations", label: "Playbook" },
-  { href: "/about", label: "About" },
-  { href: "/#faq", label: "FAQ" },
-  { href: "/contact", label: "Contact" },
-];
+const NAV_LEFT = SITE_NAV.slice(0, 3);
+const NAV_RIGHT = SITE_NAV.slice(3);
 
 export default function Header() {
   return (
@@ -25,20 +16,20 @@ export default function Header() {
         className="sticky top-0 z-50 border-b border-[var(--line)] bg-[color-mix(in_srgb,var(--paper)_88%,transparent)] backdrop-blur-md"
       >
         <div className="frame grid h-[4.5rem] grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-4">
-          <nav aria-label="Primary" className="hidden items-center gap-9 md:flex">
+          <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex xl:gap-9">
             {NAV_LEFT.map((l) => (
               <a key={l.href} href={l.href} className="nav-link">
                 {l.label}
               </a>
             ))}
           </nav>
-          <div className="md:hidden">
-            <MobileMenu links={[...NAV_LEFT, ...NAV_RIGHT]} />
+          <div className="lg:hidden">
+            <MobileMenu links={[...SITE_NAV]} />
           </div>
 
           <a
             href="/"
-            className="group flex items-center gap-2.5 sm:gap-3 text-[var(--ink)] no-underline"
+            className="group flex min-h-[44px] items-center gap-2.5 sm:gap-3 text-[var(--ink)] no-underline"
             aria-label="Alamo St Advisors — home"
           >
             <Mark className="h-7 w-6 transition-transform duration-700 [transition-timing-function:var(--ease)] group-hover:-translate-y-px" />
@@ -47,16 +38,29 @@ export default function Header() {
             </span>
           </a>
 
-          <nav aria-label="Secondary" className="hidden items-center justify-end gap-9 md:flex">
+          <nav aria-label="Secondary" className="hidden items-center justify-end gap-7 lg:flex xl:gap-9">
             {NAV_RIGHT.map((l) => (
-              <a key={l.href} href={l.href} className="nav-link">
+              <a
+                key={l.href}
+                href={l.href}
+                className={`nav-link${l.label === "Sign in" ? " !text-[var(--accent)]" : ""}`}
+                {...(l.label === "Sign in"
+                  ? { "aria-label": "Sign in to Vector Research", title: "Sign in with a passkey" }
+                  : {})}
+              >
                 {l.label}
+                {l.label === "Sign in" ? <span aria-hidden="true">&nbsp;↗</span> : null}
               </a>
             ))}
           </nav>
-          <div className="flex justify-end md:hidden">
-            <a href="/contact" className="nav-link !text-[var(--accent)]">
-              Contact
+          <div className="flex justify-end lg:hidden">
+            <a
+              href="https://app.alamost.com/"
+              className="nav-link !text-[var(--accent)]"
+              aria-label="Sign in to Vector Research"
+              title="Sign in with a passkey"
+            >
+              Sign in <span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>

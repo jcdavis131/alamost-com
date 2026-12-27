@@ -1,11 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
-
-const nav = [
-  ["Platform", "#platform"], ["Bench", "#bench"], ["Research", "#research"],
-  ["Advisory", "#advisory"], ["About", "/about"], ["Contact", "/contact"],
-];
+import { SITE_NAV } from "@/app/components/site-nav";
 
 export function Navigation({children}: {children: ReactNode}) {
   const [open, setOpen] = useState(false);
@@ -27,8 +23,14 @@ export function Navigation({children}: {children: ReactNode}) {
       document.removeEventListener("focusin", outside);
     };
   }, [open]);
-  const links = nav.map(([text, href]) =>
-    <a key={href} href={href} onClick={() => setOpen(false)}>{text}</a>
+  const links = SITE_NAV.map(({ label, href }) =>
+    label === "Sign in" ? (
+      <a key={href} className="vr-signin" href={href} aria-label="Sign in to Vector Research" title="Sign in with a passkey" onClick={() => setOpen(false)}>
+        Sign in <span aria-hidden="true">↗</span>
+      </a>
+    ) : (
+      <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>
+    )
   );
   return (
     <header className="vr-header">
@@ -36,12 +38,7 @@ export function Navigation({children}: {children: ReactNode}) {
         <nav aria-label="Products">{links.slice(0, 3)}</nav>
         <button ref={toggle} type="button" aria-expanded={open} aria-controls="vr-mobile" onClick={() => setOpen(!open)}>{open ? "Close" : "Menu"}</button>
         <div onClick={() => setOpen(false)}>{children}</div>
-        <nav aria-label="Company and workspace">
-          {links.slice(3)}
-          <a className="vr-signin" href="https://app.alamost.com/" aria-label="Sign in to Vector Research" title="Sign in with a passkey" onClick={() => setOpen(false)}>
-            Sign in <span aria-hidden="true">↗</span>
-          </a>
-        </nav>
+        <nav aria-label="Company and workspace">{links.slice(3)}</nav>
       </div>
       <nav aria-label="Mobile" id="vr-mobile" hidden={!open}>{links}</nav>
     </header>
