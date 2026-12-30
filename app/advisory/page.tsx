@@ -20,10 +20,6 @@ export const metadata: Metadata = {
  * homepage; advisory is the subordinate productized lane). Deliverables,
  * shape, and boundaries are the existing needs-assessment service copy —
  * nothing here invents an offer, a price, a client, or a metric.
- *
- * Price and meeting-booking placeholders below are DRAFT-ONLY and are
- * deliberately not live-looking: they must be replaced with Cameron's
- * number/link, or removed, before this page is merged or deployed.
  */
 export default function AdvisoryPage() {
   const jsonLd = {
@@ -78,32 +74,6 @@ export default function AdvisoryPage() {
             </a>
           </div>
         </PageHero>
-
-        {/* Draft placeholders — not live, not a price, not a booking link. */}
-        <section aria-labelledby="draft-placeholders" className="section pt-12 sm:pt-16">
-          <div className="frame">
-            <div className="mx-auto max-w-3xl border border-dashed border-[var(--accent)] bg-[var(--paper-2)] px-6 py-8 text-center sm:px-10">
-              <p className="label label-accent">Draft placeholders — not live</p>
-              <h2 id="draft-placeholders" className="display t-item mt-4">
-                Price and booking are not published yet
-              </h2>
-              <p className="body mt-4">
-                <strong>Price: NEEDS CAMERON NUMBER.</strong> No price, range,
-                or &ldquo;starts at&rdquo; figure is published on this page,
-                and none should be inferred from it.
-              </p>
-              <p className="body mt-3">
-                <strong>Book a meeting: NEEDS CAMERON LINK.</strong> No
-                calendar or booking link is wired up here. Until one is, the
-                working contact path is the{" "}
-                <a href="/contact" className="text-[var(--accent)]">
-                  contact page
-                </a>
-                .
-              </p>
-            </div>
-          </div>
-        </section>
 
         {/* Deliverables — same copy as /services/needs-assessments. */}
         <section aria-labelledby="deliverables-title" className="section pt-0 sm:pt-0">
