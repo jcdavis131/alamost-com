@@ -54,7 +54,7 @@ export default function PlaybookPage() {
   return (
     <div>
       <Header />
-      <main>
+      <main id="main">
         <section className="hero-grain">
           <div className="mx-auto max-w-5xl px-6 pb-16 pt-16 sm:pt-20">
             <p className="step-num mb-4">PLAYBOOK</p>
