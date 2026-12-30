@@ -31,20 +31,6 @@ One navigation everywhere — Platform · Bench · Research · Advisory ·
 About · Contact · Sign in — defined once in `app/components/site-nav.ts`
 and used by the homepage chrome and every interior header/footer.
 
-## Draft placeholders (do not deploy as-is)
-
-`/advisory` carries two clearly marked draft placeholders, because the
-numbers/accounts behind them do not exist yet:
-
-- **Price: NEEDS CAMERON NUMBER** — no price, range, or "starts at"
-  figure is published anywhere on the site.
-- **Book a meeting: NEEDS CAMERON LINK** — no calendar/booking link is
-  wired up; the working contact path is `/contact`.
-
-Replace them with real values (or remove the placeholder block) before
-merging/deploying a branch that contains them. They are deliberately
-styled not to look live.
-
 ## Design
 
 Drafting Board: paper by day, night-board by night
